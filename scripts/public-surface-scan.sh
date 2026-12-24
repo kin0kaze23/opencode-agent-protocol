@@ -64,11 +64,12 @@ echo "Scanning: $ROOT_DIR"
 echo ""
 
 # ─────────────────────────────────────────────────────────────
-# 1. Personal legal identity
+# 1. Personal legal identity (configure via PUBLIC_SCAN_IDENTITY, pipe-separated)
 # ─────────────────────────────────────────────────────────────
-scan_category "Personal legal identity" \
-  'kin0kaze' \
-  'kin0kaze'
+if [ -n "${PUBLIC_SCAN_IDENTITY:-}" ]; then
+  IFS='|' read -r -a IDENTITY_PATTERNS <<< "$PUBLIC_SCAN_IDENTITY"
+  scan_category "Personal legal identity" "${IDENTITY_PATTERNS[@]}"
+fi
 
 # ─────────────────────────────────────────────────────────────
 # 2. Personal project names — variant-aware
