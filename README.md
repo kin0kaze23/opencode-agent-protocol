@@ -6,10 +6,11 @@
 > **Disclaimer:** This project is not affiliated with or endorsed by OpenCode unless otherwise stated. It is an independent protocol built on top of the OpenCode CLI.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Status: archived](https://img.shields.io/badge/status-archived-lightgrey)
 
 ## Status
 
-Actively maintained. The protocol is production-oriented and versioned through tagged releases. Breaking changes are documented in the [changelog](CHANGELOG.md) and release notes.
+**Archived** — kept as a reference snapshot; no longer actively maintained. The protocol is production-oriented and versioned through tagged releases. Breaking changes are documented in the [changelog](CHANGELOG.md) and release notes.
 
 ## What This Is
 
